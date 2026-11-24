@@ -1,14 +1,14 @@
-**California ΔG wiki**
+**California ΔG wiki, reading order**
 
-1. [README: Start Here](README)
-2. [Home](Home)
-3. [Bottom-Up Reverse Math](Reverse-Math)
-4. [Locked California Formula](Locked-California-Formula)
-5. [Floor and Ceiling Counties](Floor-and-Ceiling)
-6. [Graphs](Graphs)
-7. [California County PDF Information](California-County-PDF-Information)
-8. [Resources](Resources)
+1. [Home](https://github.com/mbenson8989/California-Election-Analysis/wiki)
+   - [README: start here](https://github.com/mbenson8989/California-Election-Analysis/wiki/README)
+2. [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
+3. [Floor and Ceiling Counties](https://github.com/mbenson8989/California-Election-Analysis/wiki/Floor-and-Ceiling)
+4. [Bottom-Up Reverse Math](https://github.com/mbenson8989/California-Election-Analysis/wiki/Reverse-Math)
+   - [Residual step: loss counties](https://github.com/mbenson8989/California-Election-Analysis/wiki/Reverse-Math#residual-step-the-25-counties-that-lost-democratic-registrants)
+5. [Locked California Formula](https://github.com/mbenson8989/California-Election-Analysis/wiki/Locked-California-Formula)
+6. [Graphs](https://github.com/mbenson8989/California-Election-Analysis/wiki/Graphs)
+7. [California County PDF Information](https://github.com/mbenson8989/California-Election-Analysis/wiki/California-County-PDF-Information)
+8. [Resources](https://github.com/mbenson8989/California-Election-Analysis/wiki/Resources)
 
-Method origin: [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
-
-*2026 figures UNOFFICIAL until the SOS certifies on December 11, 2026.*
+\*2026 figures are UNOFFICIAL until the Dec 11, 2026 state certification.

@@ -1,3 +1,5 @@
+# Bottom-Up Reverse Math
+
 > **\*2026 figures are UNOFFICIAL.** The California Secretary of State (SOS) results site, electionresults.sos.ca.gov, labels the November 3, 2026 general election results "Unofficial" (semi-final unofficial results with county updates; statewide figures as of November 19, 2026, 1:59 p.m. Pacific; pulled November 19, 2026). Counties are still in the canvass: the SOS Unprocessed Ballots Report (as of 11/18/2026 5:33 p.m.) estimated 100,313 ballots statewide still to process, plus 96,238 ballots left to cure. Counties must report final official results by December 4, 2026, and the SOS certifies on December 11, 2026, so these pages need a re-run after certification. 2022 figures are the certified Statement of Vote (certificate dated the 16th day of December, 2022). **P** = Democratic share of registered voters in the SOS 15-day Report of Registration (close of registration: as of October 24, 2022 and as of October 19, 2026). Governor race only. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 The reverse math runs bottom-up: start with the ceiling county, then the largest counties, then every county, and only then solve backward for the votes the pattern implies. Each step uses the same three numbers per county and year: Democratic governor votes, total ballots cast, and the Democratic share of registration P.
@@ -31,6 +33,22 @@ Los Angeles alone cast 3,180,986\* of the state's 13,422,913\* ballots in 2026\*
 ## Step three: all counties
 
 Across all 58 counties, ΔG is positive in 57 and negative in 1. The county median is +8.08\*. Statewide, G went from +11.18 to +19.62\*, a ΔG of +8.45\*. The full table is at the bottom of this page.
+
+## California-only constants (forward surplus fit)
+
+California's own constants are fitted from California data only; no other state's constant is reused. For each county, G = S − P (Democratic share of ballots cast minus Democratic share of registration, in points) and P = Democratic registration share (%). Ordinary least squares across the 58 counties fits **G = m × (P/100) + b**. (Kansas calls the same quantity the surplus S and its registration share D.)
+
+| Fit | n | m (multiplier) | b (offset, pts) | R² | Residual SD (pts) | Counties within ±2 / ±5 pts of the line |
+|---|---|---|---|---|---|---|
+| 2022 (official) | 58 | 36.93 (95% CI 28.07 to 45.80) | −6.35 (−10.00 to −2.70) | 0.554 | 3.77 | 21 / 47 |
+| 2026\* (unofficial) | 58 | 24.89 (95% CI 19.50 to 30.29) | 7.61 (5.48 to 9.74) | 0.604 | 2.29 | 37 / 55 |
+| Pooled, both years | 116 | 27.70 (95% CI 18.44 to 36.95) | 1.93 (−1.80 to 5.66) | 0.236 | 5.64 | 22 / 69 |
+
+**How to read it.** A county with P = 40% registered Democrats is expected to have G = m × 0.40 + b: in 2022 about 8.43 points, in 2026\* about 17.57 points. In both years the Democratic candidate ran further ahead of Democratic registration in counties with more registered Democrats.
+
+**Tightness.** The residual SD (the typical distance of a county from the fitted line) tightened from 3.77 points in 2022 to 2.29 in 2026\*, and R² rose from 0.554 to 0.604. Testing both years in one model, the 2026 line is flatter (m lower by 12.04, p = 2.2e-02) with a higher offset (b higher by 13.96, p = 9.8e-10). In 2026\* the county surplus followed registration share more closely than in 2022, while rising almost everywhere.
+
+The same 2022 and 2026\* lines appear on the [Locked California Formula](Locked-California-Formula) page; this section adds the Kansas-style table. 2026 figures are unofficial and will be refit after the December 11, 2026 certification.
 
 ## Residual step: the 25 counties that lost Democratic registrants
 
@@ -151,4 +169,4 @@ Registration-scaled gap, summed over counties: +2,080,143\*. Counties with negat
 | Alpine | 42.40 | 58.27 | +15.86 | 42.31 | 66.40 | +24.08 | +8.22 | non-loss | +50 |
 
 ---
-**Related:** [Home](Home) · [Locked California Formula](Locked-California-Formula) · [Floor and Ceiling Counties](Floor-and-Ceiling) · [Graphs](Graphs) · [California County PDF Information](California-County-PDF-Information) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
+**Related:** [Home](Home) · [Locked California Formula](Locked-California-Formula) · [Floor and Ceiling Counties](Floor-and-Ceiling) · [Graphs](Graphs) · [California County PDF Information](California-County-PDF-Information) · [Resources](Resources) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)

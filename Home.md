@@ -1,17 +1,20 @@
-> **\*2026 figures are UNOFFICIAL.** The California Secretary of State (SOS) results site, electionresults.sos.ca.gov, labels the November 3, 2026 general election results "Unofficial" (semi-final unofficial results with county updates; statewide figures as of November 19, 2026, 1:59 p.m. Pacific; pulled November 19, 2026). Counties are still in the canvass: the SOS Unprocessed Ballots Report (as of 11/18/2026 5:33 p.m.) estimated 100,313 ballots statewide still to process, plus 96,238 ballots left to cure. Counties must report final official results by December 4, 2026, and the SOS certifies on December 11, 2026, so these pages need a re-run after certification. 2022 figures are the certified Statement of Vote (certificate dated the 16th day of December, 2022). **P** = Democratic share of registered voters in the SOS 15-day Report of Registration (close of registration: as of October 24, 2022 and as of October 19, 2026). Governor race only. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. These pages measure a pattern; they make no claim about intent, fraud or cause.
+# California 2022 vs 2026 Governor Race: ΔG Method
 
-> ### [Resources: ten highest vote-flip counties and the Guarantee Clause](Resources)
-> Ten county graphics (Democratic registration fell while Democratic governor votes rose), the ranking rule, and a draft Guarantee Clause post with citation notes. 2026 figures UNOFFICIAL.
+> **\*2026 figures are UNOFFICIAL.** The California Secretary of State (SOS) results site, electionresults.sos.ca.gov, labels the November 3, 2026 general election results "Unofficial" (semi-final unofficial results with county updates; statewide figures as of November 19, 2026, 1:59 p.m. Pacific; pulled November 19, 2026). Counties are still in the canvass: the SOS Unprocessed Ballots Report (as of 11/18/2026 5:33 p.m.) estimated 100,313 ballots statewide still to process, plus 96,238 ballots left to cure. Counties must report final official results by December 4, 2026, and the SOS certifies on December 11, 2026, so these pages need a re-run after certification. 2022 figures are the certified Statement of Vote (certificate dated the 16th day of December, 2022). **P** = Democratic share of registered voters in the SOS 15-day Report of Registration (close of registration: as of October 24, 2022 and as of October 19, 2026). Governor race only. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 Method developed by Morissa Benson (CD3 Vice Chair, Nebraska GOP). It began with her [Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit) on the [Nebraska Election Analysis wiki](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki). That audit is where the ΔG method and the reverse step come from. This wiki applies the same arithmetic to all 58 California counties. California has party registration, so it uses the registration baseline, as the Nevada, North Carolina, Kansas and Pennsylvania analyses do. Data: California Secretary of State Statement of Vote, Reports of Registration and election-night results ([sos.ca.gov](https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-nov-8-2022/statement-vote), [Report of Registration](https://www.sos.ca.gov/elections/report-registration/15day-general-2026), [electionresults.sos.ca.gov](https://electionresults.sos.ca.gov/)). Population (sort order only) comes from the U.S. Census Bureau. Compiled November 19, 2026. Code and data: [California-Election-Analysis](https://github.com/mbenson8989/California-Election-Analysis).
 
-## Pages
+**New here? Start with the [README](README).** &nbsp;|&nbsp; **[Resources](Resources): the Attorney General letter, letters for all 58 county elections officials, voting equipment by county, the laws cited, ten shareable county graphics and a Guarantee Clause graphic.**
+
+## Contents
+
+Start with the Cedar County audit in Nebraska. That is where the method began. The California pages then build up from one county (Colusa) to the five largest counties, to all 58 counties, and to the formula.
 
 1. [Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit) (Nebraska wiki): where the method started
-2. [Bottom-Up Reverse Math](Reverse-Math): Colusa (the ceiling county), the five largest counties, then all counties, solved backward for implied extra votes
+2. [Bottom-Up Reverse Math](Reverse-Math): Colusa (the ceiling county), the five largest counties, then all counties, solved backward for implied extra votes, and the California-only constants fitted from California data
 3. [Locked California Formula](Locked-California-Formula): the California fitted equation, a blank template, a worked example and the California-only constants
-4. [Floor and Ceiling Counties](Floor-and-Ceiling): the floor and ceiling counties, the counties narrowed out of the fit, and the over-ballot check
-5. [Graphs](Graphs): slope chart, ΔG by population, the ΔS and ΔP components, forward fit, residuals and the over-ballot check
+4. [Floor and Ceiling Counties](Floor-and-Ceiling): the floor and ceiling counties, the floor and ceiling constants, the counties narrowed out of the fit, the over-ballot check, and mail voting
+5. [Graphs](Graphs): county slope chart, forward-fit scatter, ΔG by population, stacked share bars with registration loss, then the ΔS and ΔP components, residuals and the over-ballot check
 6. [California County PDF Information](California-County-PDF-Information): the county PDF (download), what each column means, and its cell-by-cell check
 
 ## Statewide at a glance
@@ -38,14 +41,8 @@ Candidates (top-two general election): 2022 Gavin Newsom (DEM, incumbent) and Br
 - **Residual step:** the 25 counties whose Democratic registration count fell run it. Residuals range from +3.02\* (Calaveras) to +12.75\* (Kings), median +6.09\*. The other 33 counties (including Los Angeles, San Diego and Orange) gained or kept Democratic registrants and are non-loss counties.
 - **Solved backward (hypothesis):** implied extra votes sum to +876,786\* across the 58 counties (+877,683\* on pooled statewide numbers); Los Angeles accounts for +180,569\*. See [Bottom-Up Reverse Math](Reverse-Math).
 - **California fitted equation (Locked page):** ΔG = +6.09 + 1.53 × (Democratic registration-share drop, points), R² 0.13. See [Locked California Formula](Locked-California-Formula#california-fitted-equation-final).
+- **California-only constants (forward surplus fit):** 2022 G = 36.93 × (P/100) − 6.35, R² 0.554; 2026\* G = 24.89 × (P/100) + 7.61, R² 0.604. See [Bottom-Up Reverse Math](Reverse-Math#california-only-constants-forward-surplus-fit).
 - **Over-ballot check:** in both years, no county has more ballots cast than registered voters on the 15-day report, none has more ballots than eligible residents, none has more registered voters than eligible residents, and none has Democratic + Republican governor votes above ballots cast. The tightest margin is Alpine (4 ballots without a governor vote in 2022, 6 in 2026\*). **No over-ballot flags.**
-
-## Verification: two independent passes over the raw SOS files
-
-- **Pass A** read structured files with structured parsers: the 2022 Statement of Vote governor table (`19-governor.xlsx`), the SOV Voter Participation Statistics by County PDF (word geometry with pdfplumber), the 2026 results site's own data API JSON (governor by county; County Reporting Status), and the 15-day Report of Registration `county.xlsx` for each year.
-- **Pass B** used separate code on different artifacts, text and regex only: the SOV governor **PDF**, the participation PDF as plain text, the **rendered** 2026 results pages a reader sees (each county's governor page and the County Reporting Status table), and the Report of Registration **PDFs**.
-- **Result:** 1,160 figure comparisons (58 counties × 20 figures). **1,160 matched, 0 mismatched.** Every statewide sum matched the SOS's own published statewide total (14 of 14), and the fitted equation and every county's inputs to it agreed in both passes (122 checks).
-- **Every number on these pages** was recomputed from the raw files through both passes and matched as displayed (see `verification/wiki_number_check.csv`). **Every cell of the county PDF** (1,180 cells) was recomputed from the raw files and matched the printed value (1,180 of 1,180).
 
 ## Read this before using the numbers
 
@@ -54,5 +51,30 @@ Candidates (top-two general election): 2022 Gavin Newsom (DEM, incumbent) and Br
 - **Ballots cast** is the county's total ballots cast in the election (SOV "Total Voters" in 2022; "Ballots Cast" on the County Reporting Status page in 2026\*), not governor votes. Ballots without a governor vote stay in the denominator of S.
 - **No other state's constant is used.** All fitted values on these pages come from California's own counties.
 
+## Verification: two independent passes over the raw SOS files
+
+- **Pass A** read structured files with structured parsers: the 2022 Statement of Vote governor table (`19-governor.xlsx`), the SOV Voter Participation Statistics by County PDF (word geometry with pdfplumber), the 2026 results site's own data API JSON (governor by county; County Reporting Status), and the 15-day Report of Registration `county.xlsx` for each year.
+- **Pass B** used separate code on different artifacts, text and regex only: the SOV governor **PDF**, the participation PDF as plain text, the **rendered** 2026 results pages a reader sees (each county's governor page and the County Reporting Status table), and the Report of Registration **PDFs**.
+- **Result:** 1,160 figure comparisons (58 counties × 20 figures). **1,160 matched, 0 mismatched.** Every statewide sum matched the SOS's own published statewide total (14 of 14), and the fitted equation and every county's inputs to it agreed in both passes (122 checks).
+- **Every number on these pages** was recomputed from the raw files through both passes and matched as displayed (see `verification/wiki_number_check.csv`). **Every cell of the county PDF** (1,180 cells) was recomputed from the raw files and matched the printed value (1,180 of 1,180).
+
+## Sources
+
+All election and registration numbers come from the California Secretary of State. Population (used only for sort order and the size slope) is from the U.S. Census Bureau. Pulled November 19, 2026; equipment, county elections offices and statute text retrieved Nov 24, 2026 (America/Chicago).
+
+| Data | Status | URL |
+|---|---|---|
+| 2022 general, governor results by county (Statement of Vote) | OFFICIAL (certified) | https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-nov-8-2022/statement-vote (19-governor.xlsx, 19-governor.pdf) |
+| 2022 general, ballots cast by county (Voter Participation Statistics by County) | OFFICIAL (certified) | https://elections.cdn.sos.ca.gov/sov/2022-general/sov/03-voter-participation-stats-by-county.pdf |
+| 2026 general, governor results and ballots cast by county (Becerra D, Hilton R) | **UNOFFICIAL\*** (semi-final; statewide as of November 19, 2026, 1:59 p.m. Pacific) | https://electionresults.sos.ca.gov/returns/governor and https://electionresults.sos.ca.gov/returns/status |
+| Voter registration by county and party, 15-day reports | SOS Report of Registration | https://www.sos.ca.gov/elections/report-registration/15day-general-2026 (2022: https://elections.cdn.sos.ca.gov/ror/15day-general-2022/county.xlsx) |
+| County elections offices (letter addressees) | SOS list | https://www.sos.ca.gov/elections/voting-resources/county-elections-offices |
+| Voting technologies in use by county, November 3, 2026 general | SOS list (as of October 2, 2026) | https://votingsystems.cdn.sos.ca.gov/oversight/county-vsys/vot-tech-by-counties-2026-2.pdf |
+| County population, July 1, 2025 | U.S. Census Bureau Vintage 2025 | https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv |
+
+Data files, charts and scripts: [mbenson8989/California-Election-Analysis](https://github.com/mbenson8989/California-Election-Analysis).
+
+**Other state wikis:** [Nebraska](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki) · [Iowa](https://github.com/mbenson8989/Iowa-Election-Analysis/wiki) · [South Dakota](https://github.com/mbenson8989/South-Dakota-Election-Analysis/wiki) · [Texas](https://github.com/mbenson8989/Texas-Election-Analysis/wiki) · [Michigan](https://github.com/mbenson8989/Michigan-Election-Analysis/wiki) · [Kansas](https://github.com/mbenson8989/Kansas-Election-Analysis/wiki) · [Nevada](https://github.com/mbenson8989/Nevada-Election-Analysis/wiki) · [North Carolina](https://github.com/mbenson8989/North-Carolina-Election-Analysis/wiki) · [Pennsylvania](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki)
+
 ---
-**Related:** [Bottom-Up Reverse Math](Reverse-Math) · [Locked California Formula](Locked-California-Formula) · [Floor and Ceiling Counties](Floor-and-Ceiling) · [Graphs](Graphs) · [California County PDF Information](California-County-PDF-Information) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
+**Related:** [Bottom-Up Reverse Math](Reverse-Math) · [Locked California Formula](Locked-California-Formula) · [Floor and Ceiling Counties](Floor-and-Ceiling) · [Graphs](Graphs) · [California County PDF Information](California-County-PDF-Information) · [Resources](Resources) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)

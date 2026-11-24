@@ -1,50 +1,70 @@
+# Graphs
+
 > **\*2026 figures are UNOFFICIAL.** The California Secretary of State (SOS) results site, electionresults.sos.ca.gov, labels the November 3, 2026 general election results "Unofficial" (semi-final unofficial results with county updates; statewide figures as of November 19, 2026, 1:59 p.m. Pacific; pulled November 19, 2026). Counties are still in the canvass: the SOS Unprocessed Ballots Report (as of 11/18/2026 5:33 p.m.) estimated 100,313 ballots statewide still to process, plus 96,238 ballots left to cure. Counties must report final official results by December 4, 2026, and the SOS certifies on December 11, 2026, so these pages need a re-run after certification. 2022 figures are the certified Statement of Vote (certificate dated the 16th day of December, 2022). **P** = Democratic share of registered voters in the SOS 15-day Report of Registration (close of registration: as of October 24, 2022 and as of October 19, 2026). Governor race only. Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. These pages measure a pattern; they make no claim about intent, fraud or cause.
 
-Every chart carries the source and the 2026 UNOFFICIAL label in its footer. Bars run left to right from the largest county to the smallest (Census Vintage 2025).
+All charts use ballots cast as the denominator of S in both years and list counties largest to smallest population (Census Vintage 2025) unless the title says otherwise. Every chart carries the source and the 2026 UNOFFICIAL label in its footer. Images are stored in the [California-Election-Analysis repo](https://github.com/mbenson8989/California-Election-Analysis).
 
-## Slope chart: G, 2022 to 2026
+## 1. County slope chart
 
 ![County G in 2022 and 2026](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_Slope_G2022_to_G2026.png)
 
-*Each line is one county. Red lines are the ceiling counties, blue lines the floor counties.*
+*Each line is one county, from its 2022 G to its 2026\* G. G rose in 57 counties and fell in 1. Red: the five ceiling counties, the largest upward shifts (Colusa +16.75\*, Merced +16.69\*, Tulare +15.44\*, Kings +15.10\*, Kern +15.07\*). Blue: the five floor counties (most Republican baseline).*
 
-## ΔG by county, population order
+## 2. Forward surplus fit: G against P
 
-![Bar chart of ΔG by county](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_DeltaG_by_Population.png)
+![G against P with fitted lines, 2022 and 2026](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_Forward_Fit_G_vs_P_2022_2026.png)
 
-*Largest county on the left. Red = ceiling, blue = floor.*
+*California-only least-squares lines. 2022: G = 36.93·(P/100) − 6.35, R² 0.554, residual SD 3.77. 2026\*: G = 24.89·(P/100) + 7.61, R² 0.604, residual SD 2.29. Solid line: all-county fit. Dashed: narrowed fit (black outline = narrowed-out county). See [Reverse-Math](Reverse-Math#california-only-constants-forward-surplus-fit).*
 
-## What ΔG is made of: ΔS vs ΔP
+## 3. ΔG by population
+
+![ΔG for all counties in population order, floor and ceiling marked](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_DeltaG_by_Population.png)
+
+*All 58 counties in population order. Red = ceiling, blue = floor. Floor constant +8.61, metro ceiling constant +8.17 (see [Floor and Ceiling](Floor-and-Ceiling#floor-and-ceiling-constants)).*
+
+![ΔG by county with names, trend against log population](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_DeltaG_by_Population_Scatter_Names.png)
+
+*ΔG\* by county with the trend against log population (+0.17 points per tenfold population, r = 0.03, p = 0.79). Dashed: county mean ΔG +8.75\* (median +8.08\*). Red: the five ceiling counties. Orange: the five lowest ΔG (San Francisco −0.34\*, Marin +0.97\*, San Mateo +2.14\*, Santa Clara +3.16\*, Alameda +4.16\*).*
+
+## 4. Stacked share bars with registration loss
+
+![Democratic share of ballots with gain stacked, registered-Democrat loss below, by population](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_Stacked_Share_Reg_Loss_by_Population.png)
+
+*Blue: the Democratic share of ballots cast kept from 2022. Orange stacked on top: the 2022 to 2026\* gain. Gray: where the share fell. Markers: P in 2022 and 2026. Navy below zero (right axis, head count): the drop in registered Democrats. The Democratic share of ballots rose in 57 counties and fell in 1; registered Democrats fell in 25.*
+
+![The same bars sorted by 2022 Democratic share](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_Stacked_Share_Reg_Loss_by_2022_Dem_Share.png)
+
+*The same bars sorted by 2022 Democratic share of ballots, highest to lowest.*
+
+## California extras
+
+These charts were on the California Graphs page before the Kansas match and are kept.
+
+### What ΔG is made of: ΔS vs ΔP
 
 ![ΔS and minus ΔP by county](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_DeltaG_Components_dS_vs_dP_by_Population.png)
 
 *Blue = change in the Democratic share of ballots; orange = minus the change in the Democratic registration share; black tick = ΔG.*
 
-## Democratic share of ballots and P, population order
+### Democratic share of ballots and P, population order
 
 ![Democratic share of ballots with registration markers](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_Stacked_Share_and_Registration_by_Population.png)
 
 *Bars: the Democratic share of ballots, with the 2026 gain stacked on top. Markers: P in each year.*
 
-## Forward fit: CA-only constants
-
-![G against P with fitted lines](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_Forward_Fit_G_vs_P_2022_2026.png)
-
-*Solid line: all-county fit. Dashed: narrowed fit. Black outline = narrowed-out county.*
-
-## ΔG vs ΔP
+### ΔG vs ΔP
 
 ![ΔG against the registration-share change](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_DeltaG_vs_DeltaP_Scatter.png)
 
 *Counties above the dotted line had a rise in S.*
 
-## Residual step and implied extra votes
+### Residual step and implied extra votes
 
 ![Residual and implied extra votes by county](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_Residual_and_Implied_Votes_by_Population.png)
 
 *Top: residual = ΔG − |ΔP| for loss counties only. Bottom: implied extra votes (symmetric log scale).*
 
-## Over-ballot check
+### Over-ballot check
 
 ![Ballots against governor votes and against registration](https://raw.githubusercontent.com/mbenson8989/California-Election-Analysis/main/CA_Overballot_Check_by_Population.png)
 
@@ -57,4 +77,4 @@ Every chart carries the source and the 2026 UNOFFICIAL label in its footer. Bars
 - Verification (both passes, figure by figure): [verification/](https://github.com/mbenson8989/California-Election-Analysis/tree/main/verification)
 
 ---
-**Related:** [Home](Home) · [Bottom-Up Reverse Math](Reverse-Math) · [Locked California Formula](Locked-California-Formula) · [Floor and Ceiling Counties](Floor-and-Ceiling) · [California County PDF Information](California-County-PDF-Information) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
+**Related:** [Home](Home) · [Bottom-Up Reverse Math](Reverse-Math) · [Locked California Formula](Locked-California-Formula) · [Floor and Ceiling Counties](Floor-and-Ceiling) · [California County PDF Information](California-County-PDF-Information) · [Resources](Resources) · [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)
